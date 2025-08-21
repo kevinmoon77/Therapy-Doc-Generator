@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.cache_notes/
+cache_notes/
+user_data.json
+config.json
+.env
+.venv/
+**/.DS_Store
